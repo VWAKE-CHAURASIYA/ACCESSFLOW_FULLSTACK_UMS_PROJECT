@@ -1,0 +1,32 @@
+/* STEP 42:[[FRONTEND]] GO TO FILE, AND USING BASH, WE CAN CREATE REACT PROJECT USING TS, THEN ADD THE PORT AS 'AUDIENCE', AND THEN ADD THIS PACKAGES WHICH WE USE IT IN OUR APPLICAITON:  */
+
+/* npm i @hookform/resolvers axios chart.js moment react-chartjs-2 react-hook-form react-hot-toast react-icons react-router-dom yup */
+
+/* STEP 43: INSTALL AND CONFIGURE FOR TAILWIND CSS V.4 FILE:  */
+@import "tailwindcss";
+
+
+/* HERE I WANT TO CREATE SOME CUSTOM REUSABLE CLASSES HERE FOR OUR APPLICATION: 
+ In Tailwind CSS v4, if we want to create reusable CSS classes, use: Recommended for reusable CSS classes: [@layer components]
+
+You can still use directives such as:
+- @theme
+- @layer
+- @apply
+- @utility
+- @variant
+
+Remember: @import "tailwindcss"; replaces the three old @tailwind directives in v4.
+Using @layer base, @layer components, and @layer utilities is completely optional in Tailwind CSS v4.
+
+Use them only when needed:
+- @layer base – for global HTML styling.
+- @layer components – for reusable CSS classes.
+- @layer utilities – for organizing custom utility styles.*/
+
+
+
+
+
+ 
+
