@@ -22,9 +22,18 @@ using UserManagementSystem.Core.Services;
 //ALONG WITHT THAT ,WE  NEED TO ALSO MAKE CHANGES ON AUTHSERVICE, AS THAT ALSO USES THIS ... 
 
 //ONCE DONE, CREATE A GITIGNORE FILE AND PASS THE ENV FOLDER, TO IT , SO THAT IT WILL NOT GOING TO BE TRACTED OR STORED BY GITHUB, 
-DotNetEnv.Env.Load();
 
 var builder = WebApplication.CreateBuilder(args);
+
+var envPath = Path.GetFullPath(
+    Path.Combine(AppContext.BaseDirectory, "../../../.env")
+);
+
+Console.WriteLine($"ENV Path: {envPath}");
+Console.WriteLine($"ENV Exists: {File.Exists(envPath)}");
+
+DotNetEnv.Env.Load(envPath);
+
 //Then configure your application:
 var connectionString =
     Environment.GetEnvironmentVariable("DB_CONNECTION")

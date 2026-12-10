@@ -1,137 +1,137 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\User-Management-System\\UserManagementSystem\\",
+  "WorkspaceRootPath": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\usermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\usermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:usermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\userinforesult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\userinforesult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\userinforesult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\constants\\staticuserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\constants\\staticuserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\constants\\staticuserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\services\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\interfaces\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\interfaces\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\interfaces\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\interfaces\\ilogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\interfaces\\ilogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\interfaces\\ilogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\loginserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\loginserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\loginserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\message\\getmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\message\\getmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\message\\getmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\message\\createmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\message\\createmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\message\\createmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\log\\getlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\log\\getlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\log\\getlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\general\\generalserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\general\\generalserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\general\\generalserviceresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\medto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\medto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\medto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\dbcontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\dbcontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\dbcontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\migrations\\20261112200038_init.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\migrations\\20261112200038_init.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:migrations\\20261112200038_init.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\migrations\\20261112200038_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\migrations\\20261112200038_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:migrations\\20261112200038_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\user-management-system\\usermanagementsystem\\core\\entities\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\entities\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\entities\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -142,7 +142,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 27,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -150,78 +150,73 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": ".env",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\.env",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\.env",
               "RelativeDocumentMoniker": ".env",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\.env*",
-              "RelativeToolTip": ".env*",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\.env",
+              "RelativeToolTip": ".env",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-09T19:22:47.071Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T19:22:47.071Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "MessageService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\MessageService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\MessageService.cs",
               "RelativeDocumentMoniker": "Core\\Services\\MessageService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\MessageService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\MessageService.cs",
               "RelativeToolTip": "Core\\Services\\MessageService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T07:28:27.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T07:28:27.063Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "LogService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\LogService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\LogService.cs",
               "RelativeDocumentMoniker": "Core\\Services\\LogService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\LogService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\LogService.cs",
               "RelativeToolTip": "Core\\Services\\LogService.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAEBgwDsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T06:51:27.444Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T06:51:27.444Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "IMessageService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\IMessageService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\IMessageService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IMessageService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\IMessageService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\IMessageService.cs",
               "RelativeToolTip": "Core\\Interfaces\\IMessageService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T06:47:38.015Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T06:47:38.015Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "ILogService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\ILogService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\ILogService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\ILogService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\ILogService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\ILogService.cs",
               "RelativeToolTip": "Core\\Interfaces\\ILogService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T06:43:19.829Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T06:43:19.829Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\AuthService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Core\\Services\\AuthService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Services\\AuthService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\AuthService.cs",
               "RelativeToolTip": "Core\\Services\\AuthService.cs",
-              "ViewState": "AgIAAF0AAAAAAAAAAIA1wI8AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAHkBAAAAAAAAAAAuwH8BAACSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T06:38:40.77Z",
               "EditorCaption": ""
@@ -230,271 +225,251 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "IAuthService.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\IAuthService.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\IAuthService.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\IAuthService.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Interfaces\\IAuthService.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Interfaces\\IAuthService.cs",
               "RelativeToolTip": "Core\\Interfaces\\IAuthService.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAwwBAAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T06:27:49.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T06:27:49.759Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "TestController.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\TestController.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\TestController.cs",
               "RelativeDocumentMoniker": "Controllers\\TestController.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\TestController.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\TestController.cs",
               "RelativeToolTip": "Controllers\\TestController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T18:27:17.786Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T18:27:17.786Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "MessagesController.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\MessagesController.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\MessagesController.cs",
               "RelativeDocumentMoniker": "Controllers\\MessagesController.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\MessagesController.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\MessagesController.cs",
               "RelativeToolTip": "Controllers\\MessagesController.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T18:26:40.149Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T18:26:40.149Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "LogsController.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\LogsController.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\LogsController.cs",
               "RelativeDocumentMoniker": "Controllers\\LogsController.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\LogsController.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\LogsController.cs",
               "RelativeToolTip": "Controllers\\LogsController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T18:26:03.34Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T18:26:03.34Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Controllers\\AuthController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T18:24:18.421Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T18:24:18.421Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 29,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Properties\\launchSettings.json",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Properties\\launchSettings.json",
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-14T17:11:17.17Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T17:11:17.17Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 30,
               "Title": "20261112200038_init.Designer.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Migrations\\20261112200038_init.Designer.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Migrations\\20261112200038_init.Designer.cs",
               "RelativeDocumentMoniker": "Migrations\\20261112200038_init.Designer.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Migrations\\20261112200038_init.Designer.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Migrations\\20261112200038_init.Designer.cs",
               "RelativeToolTip": "Migrations\\20261112200038_init.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T14:13:28.714Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T14:13:28.714Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "StaticUserRoles.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Constants\\StaticUserRoles.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Constants\\StaticUserRoles.cs",
               "RelativeDocumentMoniker": "Core\\Constants\\StaticUserRoles.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Constants\\StaticUserRoles.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Constants\\StaticUserRoles.cs",
               "RelativeToolTip": "Core\\Constants\\StaticUserRoles.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T13:03:31.718Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T13:03:31.718Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "GetMessageDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Message\\GetMessageDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Message\\GetMessageDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Message\\GetMessageDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Message\\GetMessageDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Message\\GetMessageDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Message\\GetMessageDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T10:11:39.196Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T10:11:39.196Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "CreateMessageDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Message\\CreateMessageDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Message\\CreateMessageDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Message\\CreateMessageDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Message\\CreateMessageDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Message\\CreateMessageDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Message\\CreateMessageDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T10:09:38.923Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T10:09:38.923Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "GetLogDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Log\\GetLogDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Log\\GetLogDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Log\\GetLogDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Log\\GetLogDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Log\\GetLogDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Log\\GetLogDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T10:07:00.797Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T10:07:00.797Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "GeneralServiceResponseDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
               "RelativeToolTip": "Core\\Dtos\\General\\GeneralServiceResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T10:04:50.633Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T10:04:50.633Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 25,
               "Title": "UpdateRoleDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\UpdateRoleDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\UpdateRoleDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\UpdateRoleDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\UpdateRoleDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\UpdateRoleDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\UpdateRoleDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:57:50.863Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:57:50.863Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "RegisterDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\RegisterDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\RegisterDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\RegisterDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\RegisterDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\RegisterDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\RegisterDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:53:33.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:53:33.974Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "MeDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\MeDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\MeDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\MeDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\MeDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\MeDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\MeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:51:29.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:51:29.918Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "UserInfoResult.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\UserInfoResult.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\UserInfoResult.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\UserInfoResult.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\UserInfoResult.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\UserInfoResult.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\UserInfoResult.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:45:21.869Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:45:21.869Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "LoginServiceResponseDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\LoginServiceResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:43:02.7Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:43:02.7Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
               "Title": "LoginDto.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\LoginDto.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\LoginDto.cs",
               "RelativeDocumentMoniker": "Core\\Dtos\\Auth\\LoginDto.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Dtos\\Auth\\LoginDto.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Dtos\\Auth\\LoginDto.cs",
               "RelativeToolTip": "Core\\Dtos\\Auth\\LoginDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T09:31:50.891Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-13T09:31:50.891Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 31,
               "Title": "20261112200038_init.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Migrations\\20261112200038_init.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Migrations\\20261112200038_init.cs",
               "RelativeDocumentMoniker": "Migrations\\20261112200038_init.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Migrations\\20261112200038_init.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Migrations\\20261112200038_init.cs",
               "RelativeToolTip": "Migrations\\20261112200038_init.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T20:00:39.855Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T20:00:39.855Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\appsettings.json",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\appsettings.json",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-12T19:23:29.432Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T19:23:29.432Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Program.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAYwG0AAAAKAAAAAAAAAA==",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-12T19:19:38.973Z",
               "EditorCaption": ""
@@ -503,79 +478,73 @@
               "$type": "Document",
               "DocumentIndex": 28,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\DbContext\\ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\DbContext\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Core\\DbContext\\ApplicationDbContext.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\DbContext\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\DbContext\\ApplicationDbContext.cs",
               "RelativeToolTip": "Core\\DbContext\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T17:48:30.748Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T17:48:30.748Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "Message.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\Message.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\Message.cs",
               "RelativeDocumentMoniker": "Core\\Entities\\Message.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\Message.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\Message.cs",
               "RelativeToolTip": "Core\\Entities\\Message.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T17:45:10.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T17:45:10.176Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 32,
               "Title": "Log.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\Log.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\Log.cs",
               "RelativeDocumentMoniker": "Core\\Entities\\Log.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\Log.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\Log.cs",
               "RelativeToolTip": "Core\\Entities\\Log.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T17:42:39.055Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T17:42:39.055Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "BaseEntity.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\BaseEntity.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Core\\Entities\\BaseEntity.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\BaseEntity.cs",
               "RelativeToolTip": "Core\\Entities\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T17:35:32.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T17:35:32.564Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\ApplicationUser.cs",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Core\\Entities\\ApplicationUser.cs",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\Core\\Entities\\ApplicationUser.cs",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Entities\\ApplicationUser.cs",
               "RelativeToolTip": "Core\\Entities\\ApplicationUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T15:15:48.25Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T15:15:48.25Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "UserManagementSystem.csproj",
-              "DocumentMoniker": "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj",
+              "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj",
               "RelativeDocumentMoniker": "UserManagementSystem.csproj",
-              "ToolTip": "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj",
+              "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj",
               "RelativeToolTip": "UserManagementSystem.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAswCIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-12T15:12:51.23Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T15:12:51.23Z"
             }
           ]
         }

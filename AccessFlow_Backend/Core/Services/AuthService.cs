@@ -380,7 +380,15 @@ namespace UserManagementSystem.Core.Services
 
             //ONCE ADDED ROLE TO AUTHCLAIMS, NOW WORK ON [SECRET KEY AND CREDENTIALS] IN A TOKEN OBJECT :
             //var authSecret = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(configuration["JWT:Secret"]));  //IT WOULD BE NEW SYMMETRIC SECURITY KEY,THIS SECRET IS COMING FROM [APPSETTING.JSON = JWT:SECRET].
-            var authSecret = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(configuration["JWT_SECRET_KEY"]));
+
+            //var authSecret = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(configuration["JWT_SECRET_KEY"]));  //REPLACE THIS WITH BELOW LINE;
+            var authSecret = new SymmetricSecurityKey(
+                Encoding.UTF8.GetBytes(
+                    Environment.GetEnvironmentVariable("JWT_SECRET_KEY")
+                    ?? throw new Exception("JWT_SECRET_KEY missing")
+                )
+            );         
+            
             //NOW LETS CREATE CREDENTIALS:
             var signingCredential = new SigningCredentials(authSecret, SecurityAlgorithms.HmacSha256);  //USING THIS ALGO, WE CAN CHECK JWT.IO
 

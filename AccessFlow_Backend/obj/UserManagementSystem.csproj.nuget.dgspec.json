@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj": {}
+    "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj": {}
   },
   "projects": {
-    "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj": {
+    "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj",
+        "projectUniqueName": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj",
         "projectName": "UserManagementSystem",
-        "projectPath": "F:\\User-Management-System\\UserManagementSystem\\UserManagementSystem.csproj",
+        "projectPath": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\UserManagementSystem.csproj",
         "packagesPath": "C:\\Users\\VIVEK CHAURASIYA\\.nuget\\packages\\",
-        "outputPath": "F:\\User-Management-System\\UserManagementSystem\\obj\\",
+        "outputPath": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
