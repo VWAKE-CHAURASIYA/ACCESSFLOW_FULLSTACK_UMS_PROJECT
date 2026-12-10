@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|solutionrelative:core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DAD05A4E-2376-4ECF-81F0-E72D98569348}|UserManagementSystem.csproj|f:\\accessflow_fullstack_ums_project\\accessflow_backend\\usermanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -142,7 +142,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 27,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -150,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": ".env",
               "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\.env",
               "RelativeDocumentMoniker": ".env",
@@ -210,15 +210,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AuthService.cs",
               "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Core\\Services\\AuthService.cs",
               "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Core\\Services\\AuthService.cs",
               "RelativeToolTip": "Core\\Services\\AuthService.cs",
-              "ViewState": "AgIAAF0AAAAAAAAAAIA1wI8AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAIsBAAAAAAAAAAAuwJMBAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T06:38:40.77Z"
+              "WhenOpened": "2026-11-19T06:38:40.77Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -450,7 +451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -462,13 +463,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "F:\\ACCESSFLOW_FULLSTACK_UMS_PROJECT\\AccessFlow_Backend\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAG0AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAqwL4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-12T19:19:38.973Z",
               "EditorCaption": ""

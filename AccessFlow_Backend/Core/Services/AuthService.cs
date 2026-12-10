@@ -395,11 +395,21 @@ namespace UserManagementSystem.Core.Services
             //NOW WE HAVE NEW TOKENS: 
             var tokenObject = new JwtSecurityToken(
                 //issuer: configuration["JWT:ValidIssuer"],
-                issuer: configuration["JWT_ISSUER"],
+                //issuer: configuration["JWT_ISSUER"],
+                issuer: Environment.GetEnvironmentVariable("JWT_ISSUER")
+    ?? throw new Exception("JWT_ISSUER missing"),
                 //audience: configuration["JWT:ValidAudience"],
-                audience: configuration["JWT_AUDIENCE"],
-                notBefore: DateTime.Now, //NOT BEFORE, IS THE STAMP OF SECURITY TIME STAMP OF CREATION.
-                expires: DateTime.Now.AddHours(3),  //WHEN TOKEN EXPIRES
+                //audience: configuration["JWT_AUDIENCE"],
+                audience: Environment.GetEnvironmentVariable("JWT_AUDIENCE")
+    ?? throw new Exception("JWT_AUDIENCE missing"),  //NOW REMEMBER THIS: This makes your issuer, audience and secret key use the same environment-variable approach.
+
+
+                  //notBefore: DateTime.Now, //NOT BEFORE, IS THE STAMP OF SECURITY TIME STAMP OF CREATION.
+                  //expires: DateTime.Now.AddHours(3),  //WHEN TOKEN EXPIRES
+
+                  notBefore: DateTime.UtcNow,
+    expires: DateTime.UtcNow.AddHours(3),
+
                 claims: authClaims,
                 signingCredentials: signingCredential
                 );
@@ -423,7 +433,7 @@ namespace UserManagementSystem.Core.Services
                 UserName = user.UserName,
                 Email = user.Email,
                 CreatedAt = user.CreatedAt,
-               // Roles = user.Roles,     //roles field is returning null because ASP.NET Core Identity does not automatically populate user roles when you retrieve users using UserManager.
+               // Roles = user.Roles,         //roles field is returning null because ASP.NET Core Identity does not automatically populate user roles when you retrieve users using UserManager.
                 Roles = Roles.ToList(),        // [ IMPORTANT: This is called parameter passing in C#. ]
             };
         }
